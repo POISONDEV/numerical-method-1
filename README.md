@@ -77,12 +77,16 @@ python numerical_method-GUI.py
 
 - Click Run and watch the table + graph 🪄
 
-### 📜 License
+---
+
+## 📜 License
 
 This project is licensed under the MIT License.
 Feel free to use, modify, and share 🌍.
 
-### 🙏 Acknowledgements
+---
+
+## 🙏 Acknowledgements
 
 - 💻 Python & Tkinter for GUI
 
@@ -93,3 +97,5 @@ Feel free to use, modify, and share 🌍.
 - 📚 Numerical Analysis textbooks for algorithm references
 
 - ☕ And coffee… because math + coding needs it!
+
+---
